@@ -1,0 +1,7 @@
+# GitHub Pages settings.
+# These files are working notes: they stay in the repository but are not published as web pages.
+exclude:
+  - content/
+  - TODO.md
+  - CLAUDE.md
+  - README.md

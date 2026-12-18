@@ -1,0 +1,12 @@
+# Mac system files
+.DS_Store
+._*
+
+# Local tool settings (not part of the website)
+.claude/
+
+# Never commit private files
+.env
+.env.*
+*.pem
+*.key
