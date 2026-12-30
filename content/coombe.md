@@ -1,185 +1,216 @@
 # Coombe case study
 
-Source: Amrita's Claude Doc "Coombe case study" (exported 16 Dec 2026). Follows the site's case study template. Lines in *italics* starting "Upload here" mark where an image goes. Text in [square brackets] is a placeholder Amrita will fill in.
+Source of truth for the Coombe page. Text in [square brackets] is a layout note for building the page. Don't show it on the site.
+Images and icons live in `assets/img/coombe/`. All icons are decorative (`alt=""`).
+Never use "she" or "her" for the women in this copy. Use "women" or "their".
 
+---
 
-## Header
+## Hero
+[Dark ink band, same as the Prevalent AI hero.]
 
-**Eyebrow:** Hospital-to-GP care pathway
+- Eyebrow: SERVICE DESIGN · IRISH PUBLIC HEALTH
+- Badge (saffron pill next to the eyebrow): UX Design Awards nominee
+- Title (h1): Closing the gaps women fall through between hospital and GP
+- Subtitle: End-to-end service design inside Ireland's health system, from discovery with clinicians to a co-designed future-state service.
+- Meta row, 4 columns:
+  - ROLE: UX researcher and service designer
+  - PARTNER: The Coombe Hospital, Dublin
+  - TEAM: 4 HCI researchers, clinical and academic supervisors
+  - TIMELINE: 12 weeks · 2026
+- Hero image: `hero-my-health-screens.webp` on a white panel, cropped from the top, about 460px tall on desktop.
+  Alt: Three My Health screens in the HSE app: a discharge summary alert, CDMP enrolment and a digital passport update
 
-**Title:** Closing the gaps women fall through between hospital and GP
+## Sidebar contents
+[Sticky, same as Prevalent AI.]
+Overview · 01 Problem · 02 Discovery · 03 Reframing · 04 Co-design · 05 Future state · 06 Implications
 
-**Subtitle:** A risk that lasts decades was being handed over by no one. I helped find out why, and what clinicians would build to fix it.
+---
 
-*Upload here: hero image for the top of the page. Suggested: the cleanest crop of your journey map, or the care passport screen. No photos of the hospital, staff or patients (ethics did not allow photography).*
+## Overview (id: overview)
 
-**Sidebar**
+Pre-eclampsia and gestational diabetes are two pregnancy complications that signal a higher risk of heart disease later in life, and both are becoming more common in Ireland. Since 2023, women who have had either one qualify for a free yearly check-up with their GP through the HSE's Chronic Disease Management Programme. But many are never enrolled, often because their diagnosis doesn't reach the GP. Over 12 weeks of discovery and co-design with The Coombe maternity hospital, GPs and the HSE, our team designed a future-state service built on systems Ireland already has.
 
-- **Role:** UX researcher and service designer
-- **Context:** MSc HCI capstone, University College Dublin, with The Coombe Hospital
-- **Team:** 4 HCI researchers (design, IT, psychology); clinical supervisor Prof. Amy O'Higgins
-- **Timeline:** \[Month 2026\] to \[Month 2026\] · Dublin
-- **Recognition:** Nominee, UX Design Awards – Spring 2027, New Talent (IDZ Berlin). Entered with Ankit Kumar Singh for UCD MSc HCI Team 7. \[Check the edition name in your nomination email\]
+### WHAT I DID
+[6 white cards in a 3-column grid, like Prevalent AI's "What I did". Icon 64px at the top, title only, no description.]
 
-**One-line summary:** Pregnancy complications flag heart disease risk decades early, but in Ireland that warning is often lost between the maternity hospital and the GP. Our research showed the handover has no owner, and clinicians co-designed two tools inside the HSE Health App to give it one.
+1. `icons/role-1-discovery.png`: Led discovery with GPs and hospital staff
+2. `icons/role-2-mapping.png`: Mapped the service from diagnosis to years later
+3. `icons/role-3-synthesis.png`: Facilitated synthesis to reframe the problem
+4. `icons/role-4-policy.png`: Grounded the service in Irish health policy
+5. `icons/role-5-future-state.png`: Designed the future-state service end to end
+6. `icons/role-6-implications.png`: Turned findings into implications for design
 
-**What I did:** Led the interviews with GPs and clinical staff, planned and facilitated the co-design workshop, synthesised the research into the journey map, actor maps and storyboards, and co-wrote the paper.
+---
 
-**Impact:** Evidence from 48 survey responses and 6 interviews showing where risk information is lost; two co-designed concepts reviewed by clinical experts; research written up for DIS 2027. \[Check and edit\]
+## 01 · PROBLEM DEFINITION (id: s1)
 
-**Constraints:** One academic year; no photography under ethics approval; women took part through surveys only; concept stage, not yet tested with women.
+### A growing heart risk that falls between hospital and GP
 
-## 01 · Context
+[Stat row, 2 columns filling the full width. Big serif number, 2px ink rule above.]
+- **1 in 8**: births in Ireland with gestational diabetes in 2024, up from 1 in 17 in 2015
+- **1 in 45**: births in Ireland with pre-eclampsia in 2024, up from 1 in 71 in 2015
 
-**Why it matters**
+[How-might-we panel: dark ink background, saffron label, large cream serif text.]
+HOW MIGHT WE
+…ensure that women aged 20 to 40 diagnosed with pre-eclampsia or gestational diabetes, and their GPs, are aware of their eligibility for annual heart check-ups, without making women responsible for passing that information on?
 
-In Ireland, gestational diabetes affects about 1 in 8 women giving birth, and pre-eclampsia about 1 in 45. Both rates have risen since 2015, according to the HSE's National Maternity Population Health Profile published in November 2026 ([Irish Examiner, 16 Nov 2026](https://www.irishexaminer.com/news/arid-41938341.html)).
+### WHAT WE SET OUT TO DO
+[Numbered rows: serif number on the left, text on the right, thin rules between rows.]
+01. Get the diagnosis to women and their GPs in time to enrol them.
+02. Help women understand what it means for their heart, in words they can follow.
+03. Keep their pregnancy history and check-ups in one place for every yearly visit.
+04. Avoid adding to hospital staff's workload at discharge.
 
-These complications are early warning signs of heart disease and stroke later in life. That makes the months after birth a rare window for prevention.
+---
 
-Ireland already has a route for it. The Chronic Disease Management Programme (CDMP) gives women with a history of these complications free annual checks with their GP. But it only works if the GP knows about the diagnosis and the woman knows she is eligible.
+## 02 · DISCOVERY (id: s2)
 
-Clinicians at The Coombe told us this is often lost at discharge. Our project set out to find where, and why.
+### How a diagnosis travels from hospital to GP, and where it gets lost
 
-*Upload here (optional): a simple graphic of the two statistics, "1 in 8" and "1 in 45", in the site's colours.*
+We visited the hospital, surveyed women, staff and GPs, and interviewed the people who record and pass on the diagnosis.
 
-## 02 · Problem
+#### WHAT WE SET OUT TO LEARN
+[3 columns, each with a 2px ink rule above, a small serif number, then the question.]
+01. How does information about heart risk travel today?
+02. Where does it fail, and why?
+03. What would hospital staff, GPs and women value most?
 
-**The handover had no owner**
+[Method numbers, 4 columns, no cards: very large serif number, thin rule, bold label, one line of muted text.]
+- **3**, Hospital visits: To the wards and diabetes clinic, noting the tools and routines around discharge.
+- **48**, Surveys: 24 women, 13 maternity staff, 11 GPs.
+- **6**, Interviews: 3 GPs, 2 diabetes midwives and the maternity record project manager.
+- **50+**, Papers and policies read: Irish policy and follow-up models abroad.
 
-No one was neglecting these women. The risk information was getting lost because no one owned the handover from hospital to GP. We found three gaps.
+[One small muted line under the numbers:]
+Women took part only through anonymous surveys, and nothing was recorded or photographed. Each researcher coded the interview notes separately before we agreed on themes together.
 
-**1. Information that does not travel**
+#### Putting it on one timeline
+We brought everything we saw and heard onto one map, following the diagnosis from pregnancy to years later. It showed three points where it gets lost.
 
-8 of 11 GPs said pregnancy complications reached them unclearly, and all 11 wanted the diagnosis and its severity stated explicitly. In the hospital record, pre-eclampsia is often typed as free text, so it never reaches the discharge summary. Whether the GP hears about it then depends on which channel carries the summary: an electronic HealthLink message gets acted on; a paper letter may not.
+[Journey timeline, built in HTML/CSS (not an image), on a white panel. An <ol> of 5 steps in a row on desktop, vertical on phone. A solid ink line runs from step 1 to step 2, then a dashed grey line with an arrow to the end. Step 1 has a filled ink dot. Steps 2–4 have saffron dots with an ink border, numbered 1, 2, 3. Step 5 has a hollow grey dot. Each step: small caps label, serif title, one muted line, then a stat line where given.]
 
-**2. A conversation no one owns**
+1. PREGNANCY: **Diagnosed in hospital.** Gestational diabetes or pre-eclampsia is recorded.
+2. LEAVING HOSPITAL (drop point 1): **No time to explain.** Staff are too rushed to talk about long-term risk. Stat: **9 of 13** maternity staff say time pressure stops it
+3. LETTER TO GP (drop point 2): **The letter leaves it out.** Details typed as free text don't reach the GP. Stat: **8 of 11** GPs say complications reach them unclearly
+4. BACK HOME (drop point 3): **Women aren't told.** Women don't know they can get free yearly check-ups. Stat: **12 of 24** women didn't know they qualified
+5. YEARS LATER: **Risk, but no follow-up.** The heart risk stays raised, and no one is checking.
 
-9 of 13 maternity staff said time pressure at discharge stops them discussing long-term risk. Several roles share the woman's care, but no single role is responsible for explaining her risk or checking that the GP was told. Whether she leaves understanding it depends on who is on shift.
+Legend under the timeline: [saffron dot] Where the diagnosis is lost · [dashed line] No one is responsible for it from here on
 
-**3. Women outside their own record**
+#### WHY IT HAPPENS
+[Numbered rows, same style as "What we set out to do", with a serif title and a muted line.]
+01. **Diagnosis often doesn't reach the GP.** Pre-eclampsia is often typed as free text, so it never reaches the discharge summary. Whether a GP hears about it then depends on whether the letter goes electronically or by post.
+02. **No single role explains the heart risk.** Several roles share care during pregnancy, but none is responsible for explaining the long-term risk or checking that the GP was told.
+03. **Follow-up depends on manual tracking, then on women.** After the six-week check, follow-up relies on someone tracking it by hand, and in the end on women remembering to raise it while caring for a newborn.
 
-12 of 24 women didn't know their complication made them eligible for free annual GP checks. Discharge summaries are written in clinical language for GPs, and many women didn't know they could see theirs.
+#### WHAT WE LEARNED ABOUT THE SYSTEM
+[2 columns, no cards: thin rule above, 64px icon, bold title, muted line.]
+- `icons/system-1-record.png`: **Maternity record not linked to GPs.** The national maternity record supports about 62% of births, but GPs keep separate records that aren't linked to it.
+- `icons/system-2-letters.png`: **Letters can arrive late.** Some hospitals still post discharge summaries, which can reach the GP after the six-week check.
 
-*Upload here: the journey map from diagnosis to long-term follow-up, with the breakdown points marked and numbered 1 to 3 to match the gaps above.*
+---
 
-*Caption: The care pathway for women diagnosed with pre-eclampsia or gestational diabetes. Numbered markers show where risk information is lost.*
+## 03 · REFRAMING (id: s3)
 
-## 03 · The turn
+### The problem wasn't forgetting. The handover had no owner.
 
-**The question that changed the problem**
+Working from the survey results, I led a session with the team to trace the root cause and ask who could hold on to the diagnosis.
 
-We started out thinking this was a reminder problem. The women were the ones who could put it right.
+[Two image + text rows, alternating sides: text left / image right, then image left / text right. No step numbers.]
 
-| What we believed | What we found |
-| --- | --- |
-| Women forget to go to follow-up, so they need reminders and tracking. | Women prioritised understanding their diagnosis over reminders. 22 of 24 said they would value a portable, plain-language summary of their health. |
-| The fix is a better message from hospital to GP. | The message has no owner at either end. A woman who understands her diagnosis and holds a record of it becomes a second route to the GP, and right now that route is closed. |
+**Why does the diagnosis get lost?**
+We asked "why?" five times at each drop point. Every chain ended in the same place: no one is responsible for passing the diagnosis on.
+Image: `five-whys-whiteboard.webp`. Caption: 5 Whys: every chain converges on one root cause.
 
-&#91;Add one line on the moment this became clear to you, e.g. which survey result or interview changed the team's direction.\]
+**Who could hold on to it?**
+We mapped everyone involved and how information passes between them. The map showed where the links break, and that no one owns those gaps.
+Image: `actors-map-whiteboard.webp`. Caption: Actors map: who talks to whom, and where it breaks.
 
-*Upload here (optional): an actor map or storyboard showing the hospital, the GP and the woman, and where responsibility falls between them.*
+[Insight block: 2px ink rule on top, thin rule below, no background.]
+THE INSIGHT
+**We called this an ownerless handover.**
+Whether the diagnosis reaches the GP depends on how it was recorded and which channel carried it, not on any one person. No role is responsible for making sure it arrives.
 
-## 04 · What we designed
+#### So we changed what we were designing for
+[Assumed → found rows. Reuse the risk → plan arrow rows from the Prevalent AI page. Column labels: WE ASSUMED / WE FOUND.]
+- Women forget follow-up, so send reminders. → 22 of 24 women wanted a plain-language summary they could keep.
+- Give women their record and they'll pass it on. → That would move the work onto women. Their own copy can only be a safety net, not the main route.
 
-**From findings to ideas: Equip, Align, Interpret**
+[Panel: cream-2 background, muted label, large ink serif text.]
+THE REFRAMED QUESTION
+How might we make ownership explicit at every handover, so women can always read their record while the hospital and GP stay responsible for sending it?
 
-We had one day together before the team split up to develop concepts individually. I proposed a three-step structure for that day and facilitated it.
+---
 
-1. **Equip:** a warm-up to ease the team into ideation. I planned a fishbone diagram, but we still had survey analysis to finish, so we put our survey insights on the whiteboard together instead. It did the same job.
-2. **Align:** a shared understanding of the problem before we diverged. I facilitated a 5 Whys with the whole team. Every "why" drew a different answer, and pulling them into one was hard, but we converged on a root cause: no actor is structurally accountable for the handover.
-3. **Interpret:** an actors map of every stakeholder and how, where and why they communicate. This became the base each of us diverged from.
+## 04 · CO-DESIGN (id: s4)
 
-We then collated our individual ideas into three concepts and took them to The Coombe for the co-design workshop.
+### Designed together with midwives, nurses and GPs
 
-*Upload here: the 5 Whys or the actors map from that session.*
+We took three early concepts from our team ideation to a 60-minute workshop at The Coombe, to shape them with the people who would run the service.
 
-**Build on what already exists**
+[Dark ink panel, 2 columns. Left: saffron label, serif line, bullets. Right: `codesign-illustration.svg` (inline it, or use <img> with the alt text below).]
+WORKSHOP
+**Two midwives, a nurse, a GP and our clinical partners, in one room.**
+- Opened by agreeing the aim, outcomes, agenda, roles, rules and timing (a meeting plan called IDOARRT), so everyone knew why they were there
+- Walked the journey map together and marked where things break down
+- Hospital staff and a GP in one conversation, each seeing the other's pressures
+- Sorted ideas by how feasible they were within existing systems
 
-In a co-design workshop, midwives, a nurse, a GP and a consultant obstetrician worked through the journey map, marked the breakdowns and prioritised fixes. Two principles came out of it. Women should hold and understand their own health information. And clinicians strongly preferred extending the HSE Health App over adding another standalone app.
+Illustration alt: Illustration: two midwives, a nurse, a GP, clinical partners and the research team around one table, marking the journey map with sticky notes
 
-*Upload here (optional): a workshop artefact, such as the prioritised ideas or annotated journey map. No photos of participants.*
+#### WHAT WE AGREED
+[2 white cards. No icons yet: leave the icon space out rather than showing a placeholder.]
+- **Use the app people already have.** Clinicians wanted to build on the HSE Health App.
+- **Women should understand their own record.** Plain language, with fixed facts such as the diagnosis kept apart from advice that can change.
 
-**Plain-language discharge summary**
+**Other ideas from the room:** start with women who already use the HSE app, and time the yearly check-up with the baby's vaccination visits.
 
-Each woman gets a version of her discharge summary written for her. It separates facts (her diagnosis and its severity) from advice (what it means for her long-term health, and that she is eligible for annual CDMP checks). It is not sent automatically in sensitive cases such as pregnancy loss.
+---
 
-*Upload here: app screen of the plain-language summary.*
+## 05 · FUTURE-STATE SERVICE (id: s5)
 
-*Upload here: app screen of the CDMP eligibility information.*
+### One health record shared by the hospital, the GP and the woman
 
-**Digital care passport**
+Image: `system-architecture.webp` on a white panel, `object-fit: contain`, about 560px tall on desktop.
+Caption: Future-state service map: MN-CMS, IPMS, HealthLink and the HSE Health App share one record.
 
-A long-term record in the app, updated by the GP, holds her complication history and the results of each annual check. The handover no longer depends on one clinician remembering to pass it on.
+[2 concept cards: phone screen on a cream-2 top area, cropped from the top, then title and text.]
+- Image `final-discharge-summary.webp` (narrow, about 260px wide). **A plain-language letter after leaving hospital.** Six weeks after discharge, women get a plain-language summary. Their GP gets the clinical version through HealthLink.
+  Alt: Plain-language maternity discharge summary in the HSE app
+- Image `final-care-passport.webp` (full card width). **A health record women keep for years.** Their history, risk and follow-ups in one place for years, with prompts at 3, 9–10 and 12–14 months.
+  Alt: Digital care passport screens with pregnancy details and follow-up records
 
-**The longitudinal layer** keeps the passport working over time, so follow-up doesn't depend on anyone remembering:
+#### DESIGNED FOR EVERYONE
+[3 white cards, styled like Prevalent AI's findings cards: tan stipple icon at top left, serif number at top right in muted colour.]
+1. `icons/inclusive-1-paper.png`: **A paper option.** For women without a verified digital ID.
+2. `icons/inclusive-2-person.png`: **A person, not a message.** For sensitive cases, such as pregnancy loss.
+3. `icons/inclusive-3-plain-words.png`: **Words anyone can understand.** For every level of health literacy.
 
-- **3 months:** a check-in after birth
-- **9–10 months:** a prompt to book the GP appointment
-- **12–14 months:** a care-gap alert to the GP if no check has been recorded
+[Cream-2 strip, text only:]
+Reviewed with clinicians, GPs and a senior HSE health informatics leader.
 
-*Upload here (optional): a simple timeline graphic or the app screens for these three points.*
+---
 
-*Upload here: app screen of the care passport.*
+## 06 · IMPLICATIONS FOR DESIGN (id: s6)
 
-**Expert review**
+### What this means for designing health services
 
-&#91;2–3 lines: what the clinical experts valued, what concerned them (e.g. GP workload, shifting responsibility onto women), and what you changed as a result.\]
+Five lessons for anyone designing care that passes between hospitals, GPs and patient apps.
 
-## 05 · My part
+[Numbered rows, compact.]
+01. **Make ownership explicit at each handover.** Map every point where responsibility for a patient changes hands, and design a clear signal at each so the next person knows it's theirs.
+02. **Separate facts from advice.** Keep diagnoses, measurements and dates apart from advice that can change, so outdated advice isn't read as settled fact.
+03. **Prefer a live record to a download.** A downloaded document goes out of date as soon as the record changes. A live record with notifications moves the work of keeping up from the patient to the system.
+04. **Treat the patient's record as a safety net.** Automatic transfer from hospital to GP stays the main route. The record women hold is a second route, not the mechanism.
+05. **Design the non-digital route too.** Some women can't get a verified digital ID or read only in their own language. Printed summaries need the same care as the app: if a route isn't drawn, it isn't designed.
 
-**My part, step by step**
+**Next:** pilot the service with women who already use the HSE app, the first time it will be tested with them directly.
 
-1. **Structured** the literature review on cardiovascular risk after pregnancy complications and on hospital-to-GP handovers, and built a glossary of the systems and acronyms.
-2. **Led** the interviews with GPs and clinical staff, covering how discharge information is recorded, sent and received.
-3. **Built** the first journey map, then the actor maps and storyboards that showed where responsibility falls through.
-4. **Facilitated** the Equip, Align, Interpret session, including the 5 Whys that led to "no actor is structurally accountable", and helped plan the co-design workshop and expert evaluation.
-5. **Designed** the longitudinal layer of the app: the 3-month check-in, the 9–10-month booking prompt and the 12–14-month GP care-gap alert.
-6. **Corrected** two survey figures against the raw data. \[Check\]
-7. **Wrote** \[what you wrote, e.g. the THEconf abstract and the Methods and Findings of the DIS 2027 paper\].
+---
 
-Team project. The final app screens and business plan were made by teammates. \[Edit if this has changed.\]
-
-&#91;If you designed any screens, wireframes or flows yourself, add them here. Recruiters for design roles will look for your own interface work.\]
-
-## 06 · Outcomes
-
-**What changed**
-
-This is a concept-stage project, so there are no usage numbers yet. These figures go in the site's outcome cards.
-
-| Number | Label | Note |
-| --- | --- | --- |
-| 48 | Survey responses | 24 women, 13 maternity staff, 11 GPs |
-| 6 | Interviews | 3 GPs, 2 diabetes midwives, 1 records manager |
-| 1 | Co-design workshop | Midwives, a nurse, a GP and a consultant obstetrician |
-| 2 | Co-designed concepts | Plain-language summary and care passport in the HSE Health App |
-| 3 | Research outputs | DIS 2027 paper (in progress), THEconf 2027 abstract, nominated for the UX Design Awards – Spring 2027, New Talent \[check status of the other two\] |
-
-&#91;Add anything the hospital did with the work, e.g. whether the record coding or HealthLink findings were shared with the hospital team.\]
-
-## 07 · Where it stops
-
-**Where this project stops**
-
-Neither design has been tested with the women it's for yet. That's the most important next step.
-
-**Limits**
-
-- Women took part through surveys only, not interviews or the workshop.
-- One hospital, and a small sample in each group.
-- A record women can carry could shift coordination work from the health system onto them, and unevenly, depending on literacy, language and digital access.
-
-**Next steps**
-
-- Test the plain-language summary and care passport with women who have had these complications.
-- Make the complication a coded, mandatory field in the maternity record, as newborn heel-prick screening already is, so it always reaches the discharge summary.
-- Explore an automatic HealthLink message or CDMP referral to the GP when a complication is diagnosed.
-
-**What I learned**
-
-&#91;1–2 lines in your own words, e.g. how designing inside national infrastructure differs from designing a standalone product.\]
-
-## Sources
-
-- [Irish Examiner: Almost 40% of women giving birth are over 35 years of age, new data shows (16 Nov 2026)](https://www.irishexaminer.com/news/arid-41938341.html), reporting the HSE National Maternity Population Health Profile: gestational diabetes 12.9% and pre-eclampsia 2.2% of births in 2024.
+## Next case study
+[Same dark card as on the Prevalent AI page. The headline is the Prevalent AI page's h1 and links to that page, with the project name and an arrow underneath.]
+NEXT CASE STUDY
+UX research as user advocacy: rethinking an enterprise security platform
+Prevalent AI →

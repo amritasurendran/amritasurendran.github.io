@@ -4,15 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Coombe · Amrita Surendran, research-led product and service designer</title>
-  <meta name="description" content="A risk that lasts decades was being handed over by no one. I helped find out why, and what clinicians would build to fix it.">
+  <meta name="description" content="Closing the gaps women fall through between hospital and GP. End-to-end service design inside Ireland’s health system, from discovery with clinicians to a co-designed future-state service.">
   <link rel="canonical" href="https://amritasurendran.github.io/work/coombe/">
 
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://amritasurendran.github.io/work/coombe/">
   <meta property="og:title" content="Closing the gaps women fall through between hospital and GP">
-  <meta property="og:description" content="A risk that lasts decades was being handed over by no one. I helped find out why, and what clinicians would build to fix it.">
-  <!-- IMAGE: swap this for the Coombe hero image once it exists -->
-  <meta property="og:image" content="https://amritasurendran.github.io/assets/img/amrita-portrait-1200.jpg">
+  <meta property="og:description" content="End-to-end service design inside Ireland’s health system, from discovery with clinicians to a co-designed future-state service.">
+  <meta property="og:image" content="https://amritasurendran.github.io/assets/img/coombe/share-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#150713">
 
@@ -51,251 +50,323 @@
     <aside class="cs-sidebar" aria-label="About this case study">
       <a class="cs-back" href="../../#work"><span aria-hidden="true">←</span> All work</a>
       <p class="cs-project">Coombe<span class="dot">.</span></p>
-      <dl class="cs-meta">
-        <div><dt>Role</dt><dd>UX researcher and service designer</dd></div>
-        <div><dt>Context</dt><dd>MSc HCI capstone, University College Dublin, with The Coombe Hospital</dd></div>
-        <div><dt>Team</dt><dd>4 HCI researchers (design, IT, psychology); clinical supervisor Prof. Amy O'Higgins</dd></div>
-        <!-- Timeline: left out until the months are filled in (see TODO.md) -->
-        <div><dt>Recognition</dt><dd>Nominee, UX Design Awards – Spring 2027, New Talent (IDZ Berlin). Entered with Ankit Kumar Singh for UCD MSc HCI Team 7.</dd></div>
-      </dl>
       <nav class="cs-toc" aria-label="Contents">
         <p class="cs-toc-title">Contents</p>
         <ol>
-          <li><a href="#context"><span class="n">01</span> Context</a></li>
-          <li><a href="#problem"><span class="n">02</span> Problem</a></li>
-          <li><a href="#the-turn"><span class="n">03</span> The turn</a></li>
-          <li><a href="#what-we-designed"><span class="n">04</span> What we designed</a></li>
-          <li><a href="#my-part"><span class="n">05</span> My part</a></li>
-          <li><a href="#outcomes"><span class="n">06</span> Outcomes</a></li>
-          <li><a href="#where-it-stops"><span class="n">07</span> Where it stops</a></li>
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#s1"><span class="n">01</span> Problem</a></li>
+          <li><a href="#s2"><span class="n">02</span> Discovery</a></li>
+          <li><a href="#s3"><span class="n">03</span> Reframing</a></li>
+          <li><a href="#s4"><span class="n">04</span> Co-design</a></li>
+          <li><a href="#s5"><span class="n">05</span> Future state</a></li>
+          <li><a href="#s6"><span class="n">06</span> Implications</a></li>
         </ol>
       </nav>
       <div class="cs-progress" aria-hidden="true"><span></span></div>
     </aside>
 
-    <main id="main" class="cs-main">
+    <main id="main" class="cs-main is-wide">
       <!-- Hero band -->
-      <section class="cs-hero dark no-image" aria-labelledby="cs-title">
+      <section class="cs-hero dark" aria-labelledby="cs-title">
         <div class="cs-inner">
           <div>
-            <p class="eyebrow">Hospital-to-GP care pathway</p>
+            <div class="cs-hero-top">
+              <p class="eyebrow">Service design · Irish public health</p>
+              <p class="badge">UX Design Awards nominee</p>
+            </div>
             <h1 id="cs-title">Closing the gaps women fall through between hospital and GP</h1>
-            <p class="cs-subtitle">A risk that lasts decades was being handed over by no one. I helped find out why, and what clinicians would build to fix it.</p>
-            <dl class="cs-meta cs-meta-mobile">
+            <p class="cs-subtitle">End-to-end service design inside Ireland’s health system, from discovery with clinicians to a co-designed future-state service.</p>
+            <dl class="cs-meta cs-meta-row">
               <div><dt>Role</dt><dd>UX researcher and service designer</dd></div>
-              <div><dt>Context</dt><dd>MSc HCI capstone, University College Dublin, with The Coombe Hospital</dd></div>
-              <div><dt>Team</dt><dd>4 HCI researchers (design, IT, psychology); clinical supervisor Prof. Amy O'Higgins</dd></div>
-              <div><dt>Recognition</dt><dd>Nominee, UX Design Awards – Spring 2027, New Talent (IDZ Berlin). Entered with Ankit Kumar Singh for UCD MSc HCI Team 7.</dd></div>
+              <div><dt>Partner</dt><dd>The Coombe Hospital, Dublin</dd></div>
+              <div><dt>Team</dt><dd>4 HCI researchers, clinical and academic supervisors</dd></div>
+              <div><dt>Timeline</dt><dd>12 weeks · 2026</dd></div>
             </dl>
           </div>
-          <!-- IMAGE: hero image for the top of the page. Suggested: the cleanest crop of your journey map, or the care passport screen. No photos of the hospital, staff or patients. When added, remove "no-image" from this section's class. -->
+          <figure class="cs-hero-img is-panel">
+            <img src="../../assets/img/coombe/hero-my-health-screens.webp" width="1600" height="1267" fetchpriority="high" alt="Three My Health screens in the HSE app: a discharge summary alert, CDMP enrolment and a digital passport update">
+          </figure>
         </div>
       </section>
 
       <div class="cs-body">
-        <!-- Summary -->
-        <section class="cs-summary" aria-label="Summary">
+        <!-- Overview -->
+        <section id="overview" class="cs-summary" aria-labelledby="overview-h">
           <div class="cs-inner">
-            <p class="cs-lead">Pregnancy complications flag heart disease risk decades early, but in Ireland that warning is often lost between the maternity hospital and the GP. Our research showed the handover has no owner, and clinicians co-designed two tools inside the HSE Health App to give it one.</p>
-            <div class="summary-cols">
-              <div>
-                <h2 class="cs-label">What I did</h2>
-                <p>Led the interviews with GPs and clinical staff, planned and facilitated the co-design workshop, synthesised the research into the journey map, actor maps and storyboards, and co-wrote the paper.</p>
-              </div>
-              <div>
-                <h2 class="cs-label">Impact</h2>
-                <p>Evidence from 48 survey responses and 6 interviews showing where risk information is lost; two co-designed concepts reviewed by clinical experts; research written up for DIS 2027.</p>
-              </div>
-              <div>
-                <h2 class="cs-label">Constraints</h2>
-                <p>One academic year; no photography under ethics approval; women took part through surveys only; concept stage, not yet tested with women.</p>
-              </div>
-            </div>
+            <h2 id="overview-h" class="cs-label">Overview</h2>
+            <p class="cs-lead">Pre-eclampsia and gestational diabetes are two pregnancy complications that signal a higher risk of heart disease later in life, and both are becoming more common in Ireland. Since 2023, women who have had either one qualify for a free yearly check-up with their GP through the HSE’s Chronic Disease Management Programme. But many are never enrolled, often because their diagnosis doesn’t reach the GP. Over 12 weeks of discovery and co-design with The Coombe maternity hospital, GPs and the HSE, our team designed a future-state service built on systems Ireland already has.</p>
+
+            <h2 class="cs-label" id="what-i-did" style="margin-top: 40px;">What I did</h2>
+            <ul class="icon-grid titles-only">
+              <li><img src="../../assets/img/coombe/icons/role-1-discovery.png" alt="" width="64" height="64" loading="lazy"><h3>Led discovery with GPs and hospital staff</h3></li>
+              <li><img src="../../assets/img/coombe/icons/role-2-mapping.png" alt="" width="64" height="64" loading="lazy"><h3>Mapped the service from diagnosis to years later</h3></li>
+              <li><img src="../../assets/img/coombe/icons/role-3-synthesis.png" alt="" width="64" height="64" loading="lazy"><h3>Facilitated synthesis to reframe the problem</h3></li>
+              <li><img src="../../assets/img/coombe/icons/role-4-policy.png" alt="" width="64" height="64" loading="lazy"><h3>Grounded the service in Irish health policy</h3></li>
+              <li><img src="../../assets/img/coombe/icons/role-5-future-state.png" alt="" width="64" height="64" loading="lazy"><h3>Designed the future-state service end to end</h3></li>
+              <li><img src="../../assets/img/coombe/icons/role-6-implications.png" alt="" width="64" height="64" loading="lazy"><h3>Turned findings into implications for design</h3></li>
+            </ul>
           </div>
         </section>
 
-        <!-- 01 · Context -->
-        <section id="context" class="cs-section" aria-labelledby="context-h">
+        <!-- 01 · Problem definition -->
+        <section id="s1" class="cs-section" aria-labelledby="s1-h">
           <div class="cs-inner">
-            <p class="cs-label">01 · Context</p>
-            <h2 id="context-h">Why it matters</h2>
-            <p>In Ireland, gestational diabetes affects about 1 in 8 women giving birth, and pre-eclampsia about 1 in 45. Both rates have risen since 2015, according to the HSE's National Maternity Population Health Profile published in November 2026 (<a href="https://www.irishexaminer.com/news/arid-41938341.html">Irish Examiner, 16 Nov 2026</a>).</p>
-            <p>These complications are early warning signs of heart disease and stroke later in life. That makes the months after birth a rare window for prevention.</p>
-            <p>Ireland already has a route for it. The Chronic Disease Management Programme (CDMP) gives women with a history of these complications free annual checks with their GP. But it only works if the GP knows about the diagnosis and the woman knows she is eligible.</p>
-            <p>Clinicians at The Coombe told us this is often lost at discharge. Our project set out to find where, and why.</p>
-            <!-- IMAGE (optional): a simple graphic of the two statistics, "1 in 8" and "1 in 45", in the site's colours. -->
-          </div>
-        </section>
-
-        <!-- 02 · Problem -->
-        <section id="problem" class="cs-section" aria-labelledby="problem-h">
-          <div class="cs-inner">
-            <p class="cs-label">02 · Problem</p>
-            <h2 id="problem-h">The handover had no owner</h2>
-            <p>No one was neglecting these women. The risk information was getting lost because no one owned the handover from hospital to GP. We found three gaps.</p>
-
-            <div class="cs-sub">
-              <h3>1. Information that does not travel</h3>
-              <p>8 of 11 GPs said pregnancy complications reached them unclearly, and all 11 wanted the diagnosis and its severity stated explicitly. In the hospital record, pre-eclampsia is often typed as free text, so it never reaches the discharge summary. Whether the GP hears about it then depends on which channel carries the summary: an electronic HealthLink message gets acted on; a paper letter may not.</p>
-            </div>
-            <div class="cs-sub">
-              <h3>2. A conversation no one owns</h3>
-              <p>9 of 13 maternity staff said time pressure at discharge stops them discussing long-term risk. Several roles share the woman's care, but no single role is responsible for explaining her risk or checking that the GP was told. Whether she leaves understanding it depends on who is on shift.</p>
-            </div>
-            <div class="cs-sub">
-              <h3>3. Women outside their own record</h3>
-              <p>12 of 24 women didn't know their complication made them eligible for free annual GP checks. Discharge summaries are written in clinical language for GPs, and many women didn't know they could see theirs.</p>
-            </div>
-            <!-- IMAGE: the journey map from diagnosis to long-term follow-up, with the breakdown points marked and numbered 1 to 3 to match the gaps above.
-                 Caption: The care pathway for women diagnosed with pre-eclampsia or gestational diabetes. Numbered markers show where risk information is lost. -->
-          </div>
-        </section>
-
-        <!-- 03 · The turn -->
-        <section id="the-turn" class="cs-section" aria-labelledby="turn-h">
-          <div class="cs-inner">
-            <p class="cs-label">03 · The turn</p>
-            <h2 id="turn-h">The question that changed the problem</h2>
-            <p>We started out thinking this was a reminder problem. The women were the ones who could put it right.</p>
-
-            <div class="table-wrap wide" role="region" aria-labelledby="turn-caption" tabindex="0">
-              <table>
-                <caption id="turn-caption" class="visually-hidden">What we believed, and what we found</caption>
-                <thead><tr><th scope="col">What we believed</th><th scope="col">What we found</th></tr></thead>
-                <tbody>
-                  <tr><td>Women forget to go to follow-up, so they need reminders and tracking.</td><td>Women prioritised understanding their diagnosis over reminders. 22 of 24 said they would value a portable, plain-language summary of their health.</td></tr>
-                  <tr><td>The fix is a better message from hospital to GP.</td><td>The message has no owner at either end. A woman who understands her diagnosis and holds a record of it becomes a second route to the GP, and right now that route is closed.</td></tr>
-                </tbody>
-              </table>
-            </div>
-            <!-- IMAGE (optional): an actor map or storyboard showing the hospital, the GP and the woman, and where responsibility falls between them. -->
-          </div>
-        </section>
-
-        <!-- 04 · What we designed -->
-        <section id="what-we-designed" class="cs-section" aria-labelledby="designed-h">
-          <div class="cs-inner">
-            <p class="cs-label">04 · What we designed</p>
-            <h2 id="designed-h">From findings to ideas: Equip, Align, Interpret</h2>
-            <p>We had one day together before the team split up to develop concepts individually. I proposed a three-step structure for that day and facilitated it.</p>
-            <ol class="steps">
-              <li><strong>Equip:</strong> a warm-up to ease the team into ideation. I planned a fishbone diagram, but we still had survey analysis to finish, so we put our survey insights on the whiteboard together instead. It did the same job.</li>
-              <li><strong>Align:</strong> a shared understanding of the problem before we diverged. I facilitated a 5 Whys with the whole team. Every "why" drew a different answer, and pulling them into one was hard, but we converged on a root cause: no actor is structurally accountable for the handover.</li>
-              <li><strong>Interpret:</strong> an actors map of every stakeholder and how, where and why they communicate. This became the base each of us diverged from.</li>
-            </ol>
-            <p>We then collated our individual ideas into three concepts and took them to The Coombe for the co-design workshop.</p>
-            <!-- IMAGE: the 5 Whys or the actors map from that session. -->
-
-            <div class="cs-sub">
-              <h3>Build on what already exists</h3>
-              <p>In a co-design workshop, midwives, a nurse, a GP and a consultant obstetrician worked through the journey map, marked the breakdowns and prioritised fixes. Two principles came out of it. Women should hold and understand their own health information. And clinicians strongly preferred extending the HSE Health App over adding another standalone app.</p>
-              <!-- IMAGE (optional): a workshop artefact, such as the prioritised ideas or annotated journey map. No photos of participants. -->
-            </div>
-
-            <div class="cs-sub">
-              <h3>Plain-language discharge summary</h3>
-              <p>Each woman gets a version of her discharge summary written for her. It separates facts (her diagnosis and its severity) from advice (what it means for her long-term health, and that she is eligible for annual CDMP checks). It is not sent automatically in sensitive cases such as pregnancy loss.</p>
-              <!-- IMAGE: app screen of the plain-language summary. -->
-              <!-- IMAGE: app screen of the CDMP eligibility information. -->
-            </div>
-
-            <div class="cs-sub">
-              <h3>Digital care passport</h3>
-              <p>A long-term record in the app, updated by the GP, holds her complication history and the results of each annual check. The handover no longer depends on one clinician remembering to pass it on.</p>
-              <p><strong>The longitudinal layer</strong> keeps the passport working over time, so follow-up doesn't depend on anyone remembering:</p>
-              <ul class="timeline">
-                <li><strong>3 months:</strong> a check-in after birth</li>
-                <li><strong>9–10 months:</strong> a prompt to book the GP appointment</li>
-                <li><strong>12–14 months:</strong> a care-gap alert to the GP if no check has been recorded</li>
-              </ul>
-              <!-- IMAGE (optional): a simple timeline graphic or the app screens for these three points. -->
-              <!-- IMAGE: app screen of the care passport. -->
-            </div>
-            <!-- Expert review: left out until it is written (see TODO.md) -->
-          </div>
-        </section>
-
-        <!-- 05 · My part -->
-        <section id="my-part" class="cs-section" aria-labelledby="part-h">
-          <div class="cs-inner">
-            <p class="cs-label">05 · My part</p>
-            <h2 id="part-h">My part, step by step</h2>
-            <ol class="steps">
-              <li><strong>Structured</strong> the literature review on cardiovascular risk after pregnancy complications and on hospital-to-GP handovers, and built a glossary of the systems and acronyms.</li>
-              <li><strong>Led</strong> the interviews with GPs and clinical staff, covering how discharge information is recorded, sent and received.</li>
-              <li><strong>Built</strong> the first journey map, then the actor maps and storyboards that showed where responsibility falls through.</li>
-              <li><strong>Facilitated</strong> the Equip, Align, Interpret session, including the 5 Whys that led to "no actor is structurally accountable", and helped plan the co-design workshop and expert evaluation.</li>
-              <li><strong>Designed</strong> the longitudinal layer of the app: the 3-month check-in, the 9–10-month booking prompt and the 12–14-month GP care-gap alert.</li>
-              <li><strong>Corrected</strong> two survey figures against the raw data.</li>
-            </ol>
-            <p>Team project. The final app screens and business plan were made by teammates.</p>
-          </div>
-        </section>
-
-        <!-- 06 · Outcomes -->
-        <section id="outcomes" class="cs-section" aria-labelledby="outcomes-h">
-          <div class="cs-inner">
-            <p class="cs-label">06 · Outcomes</p>
-            <h2 id="outcomes-h">What changed</h2>
-            <p>This is a concept-stage project, so there are no usage numbers yet.</p>
+            <p class="cs-label">01 · Problem definition</p>
+            <h2 id="s1-h">A growing heart risk that falls between hospital and GP</h2>
             <ul class="stats">
-              <li class="stat"><span class="stat-num">48</span><span class="stat-label">Survey responses</span><span class="stat-note">24 women, 13 maternity staff, 11 GPs</span></li>
-              <li class="stat"><span class="stat-num">6</span><span class="stat-label">Interviews</span><span class="stat-note">3 GPs, 2 diabetes midwives, 1 records manager</span></li>
-              <li class="stat"><span class="stat-num">1</span><span class="stat-label">Co-design workshop</span><span class="stat-note">Midwives, a nurse, a GP and a consultant obstetrician</span></li>
-              <li class="stat"><span class="stat-num">2</span><span class="stat-label">Co-designed concepts</span><span class="stat-note">Plain-language summary and care passport in the HSE Health App</span></li>
-              <!-- Research outputs card (3): left out until its status is checked (see TODO.md) -->
+              <li><span class="stat-num">1 in 8</span> <span class="stat-text">births in Ireland with gestational diabetes in 2024, up from 1 in 17 in 2015</span></li>
+              <li><span class="stat-num">1 in 45</span> <span class="stat-text">births in Ireland with pre-eclampsia in 2024, up from 1 in 71 in 2015</span></li>
+            </ul>
+
+            <div class="hmw dark">
+              <p class="cs-label">How might we</p>
+              <p class="hmw-text">…ensure that women aged 20 to 40 diagnosed with pre-eclampsia or gestational diabetes, and their GPs, are aware of their eligibility for annual heart check-ups, without making women responsible for passing that information on?</p>
+            </div>
+
+            <h3 class="cs-label" id="aims-h">What we set out to do</h3>
+            <ol class="strands rows" aria-labelledby="aims-h">
+              <li><span>Get the diagnosis to women and their GPs in time to enrol them.</span></li>
+              <li><span>Help women understand what it means for their heart, in words they can follow.</span></li>
+              <li><span>Keep their pregnancy history and check-ups in one place for every yearly visit.</span></li>
+              <li><span>Avoid adding to hospital staff’s workload at discharge.</span></li>
+            </ol>
+          </div>
+        </section>
+
+        <!-- 02 · Discovery -->
+        <section id="s2" class="cs-section" aria-labelledby="s2-h">
+          <div class="cs-inner">
+            <p class="cs-label">02 · Discovery</p>
+            <h2 id="s2-h">How a diagnosis travels from hospital to GP, and where it gets lost</h2>
+            <p>We visited the hospital, surveyed women, staff and GPs, and interviewed the people who record and pass on the diagnosis.</p>
+
+            <h3 class="cs-label" id="learn-h">What we set out to learn</h3>
+            <ol class="stats stats-3" aria-labelledby="learn-h">
+              <li><span class="stat-index" aria-hidden="true">01</span> <span class="stat-text">How does information about heart risk travel today?</span></li>
+              <li><span class="stat-index" aria-hidden="true">02</span> <span class="stat-text">Where does it fail, and why?</span></li>
+              <li><span class="stat-index" aria-hidden="true">03</span> <span class="stat-text">What would hospital staff, GPs and women value most?</span></li>
+            </ol>
+
+            <ul class="stats stats-4">
+              <li><span class="stat-num">3</span> <span class="stat-label">Hospital visits</span> <span class="stat-note">To the wards and diabetes clinic, noting the tools and routines around discharge.</span></li>
+              <li><span class="stat-num">48</span> <span class="stat-label">Surveys</span> <span class="stat-note">24 women, 13 maternity staff, 11 GPs.</span></li>
+              <li><span class="stat-num">6</span> <span class="stat-label">Interviews</span> <span class="stat-note">3 GPs, 2 diabetes midwives and the maternity record project manager.</span></li>
+              <li><span class="stat-num">50+</span> <span class="stat-label">Papers and policies read</span> <span class="stat-note">Irish policy and follow-up models abroad.</span></li>
+            </ul>
+            <p class="small-note">Women took part only through anonymous surveys, and nothing was recorded or photographed. Each researcher coded the interview notes separately before we agreed on themes together.</p>
+
+            <div class="cs-sub">
+              <h3 id="journey-h">Putting it on one timeline</h3>
+              <p>We brought everything we saw and heard onto one map, following the diagnosis from pregnancy to years later. It showed three points where it gets lost.</p>
+              <div class="journey">
+                <ol class="journey-steps" aria-labelledby="journey-h">
+                <li class="is-start"><span class="journey-dot" aria-hidden="true"></span>
+                  <p class="journey-label">Pregnancy</p>
+                  <p class="journey-title">Diagnosed in hospital.</p>
+                  <p class="journey-text">Gestational diabetes or pre-eclampsia is recorded.</p>
+                </li>
+                <li class="is-drop"><span class="journey-dot" aria-hidden="true">1</span>
+                  <p class="journey-label"><span class="visually-hidden">Drop point 1: </span>Leaving hospital</p>
+                  <p class="journey-title">No time to explain.</p>
+                  <p class="journey-text">Staff are too rushed to talk about long-term risk.</p><p class="journey-stat"><strong>9 of 13</strong> maternity staff say time pressure stops it</p>
+                </li>
+                <li class="is-drop"><span class="journey-dot" aria-hidden="true">2</span>
+                  <p class="journey-label"><span class="visually-hidden">Drop point 2: </span>Letter to GP</p>
+                  <p class="journey-title">The letter leaves it out.</p>
+                  <p class="journey-text">Details typed as free text don’t reach the GP.</p><p class="journey-stat"><strong>8 of 11</strong> GPs say complications reach them unclearly</p>
+                </li>
+                <li class="is-drop"><span class="journey-dot" aria-hidden="true">3</span>
+                  <p class="journey-label"><span class="visually-hidden">Drop point 3: </span>Back home</p>
+                  <p class="journey-title">Women aren’t told.</p>
+                  <p class="journey-text">Women don’t know they can get free yearly check-ups.</p><p class="journey-stat"><strong>12 of 24</strong> women didn’t know they qualified</p>
+                </li>
+                <li class="is-end"><span class="journey-dot" aria-hidden="true"></span>
+                  <p class="journey-label">Years later</p>
+                  <p class="journey-title">Risk, but no follow-up.</p>
+                  <p class="journey-text">The heart risk stays raised, and no one is checking.</p>
+                </li>
+                </ol>
+                <ul class="journey-legend">
+                  <li><span class="key-dot" aria-hidden="true"></span>Where the diagnosis is lost</li>
+                  <li><span class="key-line" aria-hidden="true"></span>No one is responsible for it from here on</li>
+                </ul>
+              </div>
+            </div>
+
+            <h3 class="cs-label" id="why-h">Why it happens</h3>
+            <ol class="strands rows" aria-labelledby="why-h">
+              <li><span><strong class="row-title">Diagnosis often doesn’t reach the GP.</strong> <span class="row-text">Pre-eclampsia is often typed as free text, so it never reaches the discharge summary. Whether a GP hears about it then depends on whether the letter goes electronically or by post.</span></span></li>
+              <li><span><strong class="row-title">No single role explains the heart risk.</strong> <span class="row-text">Several roles share care during pregnancy, but none is responsible for explaining the long-term risk or checking that the GP was told.</span></span></li>
+              <li><span><strong class="row-title">Follow-up depends on manual tracking, then on women.</strong> <span class="row-text">After the six-week check, follow-up relies on someone tracking it by hand, and in the end on women remembering to raise it while caring for a newborn.</span></span></li>
+            </ol>
+
+            <h3 class="cs-label" id="system-h">What we learned about the system</h3>
+            <ul class="stats is-thin" aria-labelledby="system-h">
+              <li><img src="../../assets/img/coombe/icons/system-1-record.png" alt="" width="64" height="64" loading="lazy"><span class="stat-label">Maternity record not linked to GPs.</span> <span class="stat-note">The national maternity record supports about 62% of births, but GPs keep separate records that aren’t linked to it.</span></li>
+              <li><img src="../../assets/img/coombe/icons/system-2-letters.png" alt="" width="64" height="64" loading="lazy"><span class="stat-label">Letters can arrive late.</span> <span class="stat-note">Some hospitals still post discharge summaries, which can reach the GP after the six-week check.</span></li>
             </ul>
           </div>
         </section>
 
-        <!-- 07 · Where it stops -->
-        <section id="where-it-stops" class="cs-section" aria-labelledby="stops-h">
+        <!-- 03 · Reframing -->
+        <section id="s3" class="cs-section" aria-labelledby="s3-h">
           <div class="cs-inner">
-            <p class="cs-label">07 · Where it stops</p>
-            <h2 id="stops-h">Where this project stops</h2>
-            <p>Neither design has been tested with the women it's for yet. That's the most important next step.</p>
+            <p class="cs-label">03 · Reframing</p>
+            <h2 id="s3-h">The problem wasn’t forgetting. The handover had no owner.</h2>
+            <p>Working from the survey results, I led a session with the team to trace the root cause and ask who could hold on to the diagnosis.</p>
+
+            <div class="media-row">
+              <div>
+                <h3>Why does the diagnosis get lost?</h3>
+                <p>We asked “why?” five times at each drop point. Every chain ended in the same place: no one is responsible for passing the diagnosis on.</p>
+              </div>
+              <figure class="cs-figure">
+                <img src="../../assets/img/coombe/five-whys-whiteboard.webp" width="1600" height="1025" loading="lazy" decoding="async" alt="Whiteboard with rows of coloured sticky notes under handwritten “why” questions">
+                <figcaption>5 Whys: every chain converges on one root cause.</figcaption>
+              </figure>
+            </div>
+            <div class="media-row is-flipped">
+              <div>
+                <h3>Who could hold on to it?</h3>
+                <p>We mapped everyone involved and how information passes between them. The map showed where the links break, and that no one owns those gaps.</p>
+              </div>
+              <figure class="cs-figure">
+                <img src="../../assets/img/coombe/actors-map-whiteboard.webp" width="1600" height="1217" loading="lazy" decoding="async" alt="Whiteboard map with hand-drawn arrows linking pregnant women, hospital staff and the GP">
+                <figcaption>Actors map: who talks to whom, and where it breaks.</figcaption>
+              </figure>
+            </div>
+
+            <div class="insight-block">
+              <p class="cs-label">The insight</p>
+              <p class="insight-line">We called this an ownerless handover.</p>
+              <p>Whether the diagnosis reaches the GP depends on how it was recorded and which channel carried it, not on any one person. No role is responsible for making sure it arrives.</p>
+            </div>
 
             <div class="cs-sub">
-              <h3>Limits</h3>
-              <ul class="list">
-                <li>Women took part through surveys only, not interviews or the workshop.</li>
-                <li>One hospital, and a small sample in each group.</li>
-                <li>A record women can carry could shift coordination work from the health system onto them, and unevenly, depending on literacy, language and digital access.</li>
-              </ul>
+              <h3 id="changed-h">So we changed what we were designing for</h3>
+              <div class="table-wrap risk-table has-arrows">
+                <table aria-labelledby="changed-h">
+                  <thead><tr><th scope="col">We assumed</th><th scope="col">We found</th></tr></thead>
+                  <tbody>
+                  <tr><th scope="row"><span class="plan-label">We assumed</span>Women forget follow-up, so send reminders.</th><td><span class="plan-label">We found</span>22 of 24 women wanted a plain-language summary they could keep.</td></tr>
+                  <tr><th scope="row"><span class="plan-label">We assumed</span>Give women their record and they’ll pass it on.</th><td><span class="plan-label">We found</span>That would move the work onto women. Their own copy can only be a safety net, not the main route.</td></tr>
+                  </tbody>
+                </table>
+              </div>
             </div>
-            <div class="cs-sub">
-              <h3>Next steps</h3>
-              <ul class="list">
-                <li>Test the plain-language summary and care passport with women who have had these complications.</li>
-                <li>Make the complication a coded, mandatory field in the maternity record, as newborn heel-prick screening already is, so it always reaches the discharge summary.</li>
-                <li>Explore an automatic HealthLink message or CDMP referral to the GP when a complication is diagnosed.</li>
-              </ul>
+
+            <div class="hmw is-light">
+              <p class="cs-label">The reframed question</p>
+              <p class="hmw-text">How might we make ownership explicit at every handover, so women can always read their record while the hospital and GP stay responsible for sending it?</p>
             </div>
-            <!-- What I learned: left out until it is written (see TODO.md) -->
           </div>
         </section>
 
-        <!-- Sources -->
-        <section class="cs-section sources" aria-labelledby="sources-h">
+        <!-- 04 · Co-design -->
+        <section id="s4" class="cs-section" aria-labelledby="s4-h">
           <div class="cs-inner">
-            <h2 id="sources-h" class="cs-label">Sources</h2>
-            <ul class="list">
-              <li><a href="https://www.irishexaminer.com/news/arid-41938341.html">Irish Examiner: Almost 40% of women giving birth are over 35 years of age, new data shows (16 Nov 2026)</a>, reporting the HSE National Maternity Population Health Profile: gestational diabetes 12.9% and pre-eclampsia 2.2% of births in 2024.</li>
+            <p class="cs-label">04 · Co-design</p>
+            <h2 id="s4-h">Designed together with midwives, nurses and GPs</h2>
+            <p>We took three early concepts from our team ideation to a 60-minute workshop at The Coombe, to shape them with the people who would run the service.</p>
+
+            <div class="hmw dark is-split">
+              <div>
+                <h3 class="cs-label">Workshop</h3>
+                <p class="hmw-text">Two midwives, a nurse, a GP and our clinical partners, in one room.</p>
+                <ul class="list">
+                  <li>Opened by agreeing the aim, outcomes, agenda, roles, rules and timing (a meeting plan called IDOARRT), so everyone knew why they were there</li>
+                  <li>Walked the journey map together and marked where things break down</li>
+                  <li>Hospital staff and a GP in one conversation, each seeing the other’s pressures</li>
+                  <li>Sorted ideas by how feasible they were within existing systems</li>
+                </ul>
+              </div>
+              <img src="../../assets/img/coombe/codesign-illustration.svg" width="400" height="320" loading="lazy" alt="Illustration: two midwives, a nurse, a GP, clinical partners and the research team around one table, marking the journey map with sticky notes">
+            </div>
+
+            <h3 class="cs-label" id="agreed-h">What we agreed</h3>
+            <ul class="insight-grid" aria-labelledby="agreed-h">
+              <li class="insight"><h3>Use the app people already have.</h3><p>Clinicians wanted to build on the HSE Health App.</p></li>
+              <li class="insight"><h3>Women should understand their own record.</h3><p>Plain language, with fixed facts such as the diagnosis kept apart from advice that can change.</p></li>
             </ul>
+            <p><strong>Other ideas from the room:</strong> start with women who already use the HSE app, and time the yearly check-up with the baby’s vaccination visits.</p>
           </div>
         </section>
 
-        <!-- End: next case study and contact -->
+        <!-- 05 · Future-state service -->
+        <section id="s5" class="cs-section" aria-labelledby="s5-h">
+          <div class="cs-inner">
+            <p class="cs-label">05 · Future-state service</p>
+            <h2 id="s5-h">One health record shared by the hospital, the GP and the woman</h2>
+            <figure class="cs-figure is-panel">
+              <a class="concept-zoom" href="../../assets/img/coombe/system-architecture.webp" target="_blank" rel="noopener">
+                <img src="../../assets/img/coombe/system-architecture.webp" width="1524" height="1600" loading="lazy" decoding="async" alt="Service map diagram: the patient’s phone, the HSE app and the GP connect through the HSE backend and an API gateway to the MN-CMS and IPMS hospital systems">
+                <span class="visually-hidden"> (opens full size in a new tab)</span>
+              </a>
+              <figcaption>Future-state service map: MN-CMS, IPMS, HealthLink and the HSE Health App share one record.</figcaption>
+            </figure>
+
+            <ul class="screen-grid">
+              <li>
+                <div class="screen is-narrow"><img src="../../assets/img/coombe/final-discharge-summary.webp" width="467" height="1600" loading="lazy" decoding="async" alt="Plain-language maternity discharge summary in the HSE app"></div>
+                <h3>A plain-language letter after leaving hospital.</h3>
+                <p>Six weeks after discharge, women get a plain-language summary. Their GP gets the clinical version through HealthLink.</p>
+              </li>
+              <li>
+                <div class="screen"><img src="../../assets/img/coombe/final-care-passport.webp" width="715" height="1600" loading="lazy" decoding="async" alt="Digital care passport screens with pregnancy details and follow-up records"></div>
+                <h3>A health record women keep for years.</h3>
+                <p>Their history, risk and follow-ups in one place for years, with prompts at 3, 9–10 and 12–14 months.</p>
+              </li>
+            </ul>
+
+            <h3 class="cs-label" id="everyone-h">Designed for everyone</h3>
+            <ol class="insight-grid" aria-labelledby="everyone-h">
+              <li class="insight">
+                <span class="insight-num" aria-hidden="true">1</span>
+                <img src="../../assets/img/coombe/icons/inclusive-1-paper.png" alt="" width="72" height="72" loading="lazy">
+                <h3>A paper option.</h3>
+                <p>For women without a verified digital ID.</p>
+              </li>
+              <li class="insight">
+                <span class="insight-num" aria-hidden="true">2</span>
+                <img src="../../assets/img/coombe/icons/inclusive-2-person.png" alt="" width="72" height="72" loading="lazy">
+                <h3>A person, not a message.</h3>
+                <p>For sensitive cases, such as pregnancy loss.</p>
+              </li>
+              <li class="insight">
+                <span class="insight-num" aria-hidden="true">3</span>
+                <img src="../../assets/img/coombe/icons/inclusive-3-plain-words.png" alt="" width="72" height="72" loading="lazy">
+                <h3>Words anyone can understand.</h3>
+                <p>For every level of health literacy.</p>
+              </li>
+            </ol>
+            <p class="note-strip">Reviewed with clinicians, GPs and a senior HSE health informatics leader.</p>
+          </div>
+        </section>
+
+        <!-- 06 · Implications for design -->
+        <section id="s6" class="cs-section" aria-labelledby="s6-h">
+          <div class="cs-inner">
+            <p class="cs-label">06 · Implications for design</p>
+            <h2 id="s6-h">What this means for designing health services</h2>
+            <p>Five lessons for anyone designing care that passes between hospitals, GPs and patient apps.</p>
+            <ol class="strands rows">
+              <li><span><strong class="row-title">Make ownership explicit at each handover.</strong> <span class="row-text">Map every point where responsibility for a patient changes hands, and design a clear signal at each so the next person knows it’s theirs.</span></span></li>
+              <li><span><strong class="row-title">Separate facts from advice.</strong> <span class="row-text">Keep diagnoses, measurements and dates apart from advice that can change, so outdated advice isn’t read as settled fact.</span></span></li>
+              <li><span><strong class="row-title">Prefer a live record to a download.</strong> <span class="row-text">A downloaded document goes out of date as soon as the record changes. A live record with notifications moves the work of keeping up from the patient to the system.</span></span></li>
+              <li><span><strong class="row-title">Treat the patient’s record as a safety net.</strong> <span class="row-text">Automatic transfer from hospital to GP stays the main route. The record women hold is a second route, not the mechanism.</span></span></li>
+              <li><span><strong class="row-title">Design the non-digital route too.</strong> <span class="row-text">Some women can’t get a verified digital ID or read only in their own language. Printed summaries need the same care as the app: if a route isn’t drawn, it isn’t designed.</span></span></li>
+            </ol>
+            <p><strong>Next:</strong> pilot the service with women who already use the HSE app, the first time it will be tested with them directly.</p>
+          </div>
+        </section>
+
+        <!-- End: next case study -->
         <section class="cs-end" aria-label="Next case study">
           <div class="cs-inner">
             <div class="next-card">
               <p class="eyebrow">Next case study</p>
-              <!-- While Design Brew is hidden, this points to Prevalent AI. When it's live, change back to: ../design-brew/ "Owning a community website from brief to build" / Design Brew -->
               <p class="next-title"><a href="../prevalent-ai/">UX research as user advocacy: rethinking an enterprise security platform</a></p>
               <p class="next-project">Prevalent AI <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></p>
-            </div>
-            <div class="cs-contact">
-              <a class="btn btn-primary" href="mailto:amritasurendran27@gmail.com">Get in touch</a>
             </div>
           </div>
         </section>

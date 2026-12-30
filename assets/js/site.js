@@ -55,16 +55,19 @@
       });
     };
 
+    // Remember which targets are in the reading band, so jumping between sections works too
+    var ids = Object.keys(map);
+    var inView = {};
     var observer = new IntersectionObserver(function (entries) {
-      // Pick the visible target closest to the top third of the screen
-      var visible = entries.filter(function (e) { return e.isIntersecting; });
-      if (!visible.length) return;
-      visible.sort(function (a, b) { return a.boundingClientRect.top - b.boundingClientRect.top; });
-      setActive(visible[0].target.id);
+      entries.forEach(function (e) { inView[e.target.id] = e.isIntersecting; });
+      var visible = ids.filter(function (id) { return inView[id]; });
+      if (visible.length) setActive(visible[visible.length - 1]);
+      // Back above the first section: highlight the first item again
+      else if (map[ids[0]].target.getBoundingClientRect().top > window.innerHeight * 0.3) setActive(ids[0]);
     }, { rootMargin: "-30% 0px -55% 0px" });
 
-    Object.keys(map).forEach(function (id) { observer.observe(map[id].target); });
-    setActive(Object.keys(map)[0]);
+    ids.forEach(function (id) { observer.observe(map[id].target); });
+    setActive(ids[0]);
   }
 
   highlightInView(Array.prototype.slice.call(document.querySelectorAll(".work-index a")));

@@ -8,7 +8,7 @@ Source: Amrita's live Base44 home page, with the changes she decided on 16 Dec 2
 - **Pronunciation (small, under the name):** pronounced "uh-MRI-tah"
 - **Role line (larger than today, the most prominent line after the name):** Research-led product and service designer
 - **Intro:** I ask probing questions to understand why people do what they do, then turn what I learn into services that work.
-- **Buttons:** "Get in touch" (primary, saffron; mailto:amritasurendran27@gmail.com) and "Download CV" (text link; `assets/cv/Amrita-Surendran-CV.pdf`, opens/downloads the PDF)
+- **Button:** "View CV" (primary, saffron; `assets/cv/Amrita-Surendran-CV.pdf`, opens the PDF in a new tab: `target="_blank"`, `rel="noopener"`, `aria-label="View CV (PDF, opens in a new tab)"`). This is the only button in the hero; email and LinkedIn are in the footer.
 - **Photo:** right-hand side on desktop, below the text on phone. Alt: Amrita Surendran.
   https://media.base44.com/images/public/6ac422eac2221d93c0c2e328/f2d300a6e_IMG_29001.JPG
   Download it into `assets/img/` and compress it for the web (it is a large phone photo): about 1200 px on the long side, WebP or a quality-80 JPEG, plus a smaller version for phones via `srcset`.
@@ -44,8 +44,8 @@ Cards, in THIS order:
    - Tag: Healthcare
    - Badge on the card image: "UX Design Awards nominee"
    - Title: Closing the gaps women fall through between hospital and GP
-   - Text: Clinical interviews, systems mapping and a care plan that follows women over 14 months.
-   - Image: none yet (Amrita will add one). Until then, a designed card cover with no "image slot" text: e.g. the aubergine background with the eyebrow and a large "1 in 8" figure in saffron.
+   - Text: Research, service mapping and co-design for one health record shared by the hospital, the GP and women.
+   - Image: `assets/img/coombe/coombe-thumbnail.webp`, same treatment as the Prevalent AI thumbnail. Alt: HSE Health App screens showing a discharge summary, CDMP enrolment and an updated digital passport.
    - Link: `work/coombe/`
 2. **Design Brew**
    - List label: Product ownership and testing · Volunteer-led Dublin design community

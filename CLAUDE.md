@@ -10,7 +10,7 @@ Amrita is a designer, not a developer. Explain each step in plain words before y
 - `content/coombe.md`: Coombe case study (lead project)
 - `content/design-brew.md`: Design Brew case study
 - `content/prevalent-ai.md`: Prevalent AI case study, with image URLs
-- `assets/cv/Amrita-Surendran-CV.pdf`: her CV, for the "Download CV" links
+- `assets/cv/Amrita-Surendran-CV.pdf`: her CV, for the "View CV" and "CV" links (they open the PDF in a new tab)
 
 **Use the words in `content/` exactly as written.** Don't rewrite, shorten, add claims, invent numbers or make up quotes. If something is missing, leave it out and list it in `TODO.md`.
 
@@ -45,7 +45,7 @@ Every text colour must pass WCAG AA (4.5:1, or 3:1 for text 24 px and up). The o
 - Weight 600 for Source Serif 4 headings. DM Sans body: 18 px on case study pages, 16–17 px elsewhere, line height about 1.6.
 - Don't use Instrument Serif, which the old site used for the hero name.
 
-**Hero:** make the name smaller than the old site (it was about 147 px; aim for about 88–96 px on desktop, fluid with `clamp()`). Make the role line "Research-led product and service designer" bigger (about 28–32 px) so it reads as the main message.
+**Hero:** make the name smaller than the old site (it was about 147 px; aim for about 88–96 px on desktop, fluid with `clamp()`). Make the role line "Research-led product and service designer" bigger (about 28–32 px) so it reads as the main message. The only button under the intro is "View CV" (primary, saffron), which opens the PDF in a new tab.
 
 **Logo:** a cursive lowercase "a" with a dot. Set it in **Source Serif 4 Italic 600**: an `a` in `--paper` on dark (`--ink` on light) followed by a period in `--saffron`. Use it in the header (with "Amrita Surendran" beside it on desktop), the footer and the favicon. For the favicon, make an SVG with the glyph converted to an outline path (fonts don't load inside favicons), on a rounded `--ink` square, plus a 180 px PNG apple-touch-icon.
 
@@ -62,7 +62,7 @@ Every text colour must pass WCAG AA (4.5:1, or 3:1 for text 24 px and up). The o
 - **Hero band (dark):** eyebrow in saffron caps, title in Source Serif 4, subtitle, hero image on the right when there is one.
 - **Summary block:** one-line summary, then three columns: What I did, Impact, Constraints (Coombe puts these in its "Header" section).
 - **Numbered sections:** small label like `01 · CONTEXT`, a Source Serif 4 heading, then body. Tables as clean, readable tables that scroll sideways on phones. Pull quotes in Source Serif 4.
-- **End:** a dark "Next case study" card linking to the next project (Coombe → Design Brew → Prevalent AI → Coombe), then a "Get in touch" button.
+- **End:** a dark "Next case study" card linking to the next project (Coombe → Design Brew → Prevalent AI → Coombe). While Design Brew is hidden, Coombe links to Prevalent AI. There are no "Get in touch" buttons anywhere on the site: people make contact through the email and LinkedIn links in the footer.
 - In `content/coombe.md` the "Header" section holds the eyebrow, title, subtitle, sidebar and summary block. Its outcome table becomes stat cards (big number, label, note).
 
 ## Placeholders: never show them on the live site
